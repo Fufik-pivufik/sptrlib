@@ -1,0 +1,2 @@
+CompileFlags:
+	Add: [-I/home/mona/programming/C/projects/libraries/sptr/include, -I/home/mona/programming/C/projects/libraries/sptr/extend, -xc, -std=c23]

@@ -1,0 +1,11 @@
+{
+  "name": "sptr",
+  "version": "",
+  "main-file": "main.c",
+  "compiler": "gcc",
+  "c++ standart": "c23",
+  "path": "/home/mona/programming/C/projects/libraries/sptr",
+  "flags": [],
+  "extends": null,
+  "test-path": "/home/mona/programming/C/projects/libraries/sptr/test/test.c"
+}
